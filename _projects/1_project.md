@@ -22,7 +22,7 @@ My research focuses on investigating Titan's internal structure and seismic acti
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="eager"
-            path="assets/img/titan/titan_global.jpeg"
+            path="assets/img/titan_global.jpeg"
             title="Titan as seen by the *Cassini* spacecraft (© NASA/JPL-Caltech)"
             class="img-fluid rounded z-depth-1"
         %}
