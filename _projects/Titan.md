@@ -33,14 +33,15 @@ My research focuses on investigating Titan's internal structure and seismic acti
 
 The physical properties and composition of Titan's subsurface ocean remain poorly constrained. In particular, the presence of dissolved ammonia (NH₃) could significantly affect the thermodynamic properties of the ocean, its density, and the structure of the surrounding ice layers.
 
-I investigate the influence of ocean composition on Titan's internal structure by developing thermodynamic models of liquid H₂O–NH₃ mixtures and incorporating their properties into numerical models of planetary interiors.
+I investigate the influence of ocean composition on Titan's internal structure through the development of thermodynamic models for liquid H₂O–NH₃ mixtures. These developments have been further refined and incorporated into **[SeaFreeze](https://github.com/Bjournaux/SeaFreeze)**, making the thermodynamic properties of H₂O–NH₃ solutions available to the broader planetary science community for use in modelling icy bodies.
+
 
 These models allow me to explore how ocean composition affects:
 - The density and thermal structure of the subsurface ocean.
 - The thickness and configuration of the surrounding ice layers.
-- Titan's gravity field and tidal response, including its Love number \(k_2\).
+- Titan's gravity field and tidal response, including its Love number $k_2$.
 
-This work aims to provide physically consistent interior models that can be used to investigate the relationship between Titan's internal structure, composition, and geophysical behaviour.
+This work aims to provide physically consistent interior models that can be used to investigate the relationship between Titan's internal structure, composition, and geophysical behavior.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -55,13 +56,13 @@ This work aims to provide physically consistent interior models that can be used
         {% include figure.liquid
             loading="lazy"
             path="assets/img/h2o_nh3_eos.png"
-            title="Thermodynamic properties of H2O-NH3 mixtures"
+            title="Thermodynamic properties of H₂O–NH₃ liquid mixtures"
             class="img-fluid rounded z-depth-1"
         %}
     </div>
 </div>
 <div class="caption">
-    (left) Schematic representation of Titan's internal structure (© A. D. Fortes/UCL/STFC). (right) Thermodynamic properties of H2O-NH3 mixtures.
+    (left) Schematic representation of Titan's internal structure (© A. D. Fortes/UCL/STFC). (Right) Thermodynamic properties of H₂O–NH₃ mixtures.
 </div>
 
 ## Seismicity and Tidal Triggering
