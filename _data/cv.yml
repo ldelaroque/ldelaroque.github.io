@@ -123,6 +123,12 @@ cv:
       - name: English
         summary: "Fluent"
 
+      - name: German
+        summary: "Upper intermediate"
+
+      - name: Japanese
+        summary: "Intermediate"
+
 
     # Interests:
       # - name: Physics
