@@ -8,74 +8,136 @@ category: work
 related_publications: true
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+# Titan: Exploring the Interior and Seismic Activity of an Ocean World
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
+## Overview
 
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+Saturn's largest moon, **Titan**, is one of the most intriguing ocean worlds in the Solar System. Beneath its dense nitrogen-rich atmosphere, methane-based hydrological cycle, and icy surface, Titan is thought to harbour a deep subsurface ocean of liquid water, potentially containing dissolved ammonia (NH₃) or sodium chloride (NaCl).
+
+Understanding Titan's interior structure, thermal evolution, and geophysical activity is essential to investigating its origin and evolution, as well as the processes that shape ocean worlds throughout the Solar System.
+
+My research focuses on investigating Titan's internal structure and seismic activity, with the broader goal of assessing the potential for future seismic observations by NASA's **_Dragonfly_** mission.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid
+            loading="eager"
+            path="assets/img/titan/titan_global.jpeg"
+            title="Titan as seen by the _Cassini_ spacecraft (© NASA/JPL-Caltech)"
+            class="img-fluid rounded z-depth-1"
+        %}
     </div>
 </div>
-<div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
-</div>
+
+## Internal Structure and Ocean Composition
+
+The physical properties and composition of Titan's subsurface ocean remain poorly constrained. In particular, the presence of dissolved ammonia (NH₃) could significantly affect the thermodynamic properties of the ocean, its density, and the structure of the surrounding ice layers.
+
+I investigate the influence of ocean composition on Titan's internal structure by developing thermodynamic models of liquid H₂O–NH₃ mixtures and incorporating their properties into numerical models of planetary interiors.
+
+These models allow me to explore how ocean composition affects:
+- The density and thermal structure of the subsurface ocean.
+- The thickness and configuration of the surrounding ice layers.
+- Titan's gravity field and tidal response, including its Love number \(k_2\).
+
+This work aims to provide physically consistent interior models that can be used to investigate the relationship between Titan's internal structure, composition, and geophysical behaviour.
+
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid
+            loading="lazy"
+            path="assets/img/titan/titan_interior.jpeg"
+            title="Schematic representation of Titan's internal structure (© A. D. Fortes/UCL/STFC)"
+            class="img-fluid rounded z-depth-1"
+        %}
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid
+            loading="lazy"
+            path="assets/img/titan/h2o_nh3_eos.png"
+            title="Thermodynamic properties of H2O-NH3 mixtures"
+            class="img-fluid rounded z-depth-1"
+        %}
     </div>
 </div>
+
+## Seismicity and Tidal Triggering
+
+Titan's seismic activity remains largely unexplored. However, its orbital eccentricity and interaction with Saturn generate periodic tidal stresses that may contribute to the activation of pre-existing faults within its icy lithosphere.
+
+My research investigates the potential for tidally triggered seismicity on Titan by combining updated tidal stress calculations with models of lithospheric flexure and fault mechanics.
+
+I use these stress fields to investigate the conditions under which faults may become unstable and to construct synthetic seismicity catalogues. These catalogues provide estimates of the possible frequency, magnitude, and spatial distribution of seismic events under different assumptions about Titan's interior and fault properties.
+
+The objective is to better constrain the potential seismic activity of Titan and identify the physical parameters that control its occurrence.
+
+## Seismic Wave Propagation and _Dragonfly_
+
+The detection of seismic events on Titan will depend not only on their magnitude and distance from the lander, but also on how seismic waves propagate through its complex icy interior.
+
+A key component of my work is therefore the investigation of seismic attenuation in water ice under conditions relevant to icy satellites. I develop and evaluate frequency-dependent attenuation models to better characterize seismic energy dissipation over the frequency range relevant to future planetary seismology experiments.
+
+By combining internal structure models, synthetic seismicity catalogues, and seismic attenuation models, I aim to investigate the detectability of Titan's seismic activity by NASA's **_Dragonfly_** mission.
+
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid
+            loading="lazy"
+            path="assets/img/titan/dragonfly1.jpg"
+            title="Dragonfly"
+            class="img-fluid rounded z-depth-1"
+        %}
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid
+            loading="lazy"
+            path="assets/img/titan/dragonfly2.jpg"
+            title="Dragonfly"
+            class="img-fluid rounded z-depth-1"
+        %}
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid
+            loading="lazy"
+            path="assets/img/titan/dragonfly3.jpg"
+            title="Dragonfly"
+            class="img-fluid rounded z-depth-1"
+        %}
+    </div>
+</div>
+
 <div class="caption">
-    This image can also have a caption. It's like magic.
+    NASA's _Dragonfly_ rotorcraft lander on Titan (© NASA/JHU APL).
 </div>
 
-You can also put regular text between your rows of images, even citations {% cite einstein1950meaning %}.
-Say you wanted to write a bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
+_Dragonfly_ will carry the DraGMet seismic package, including a vertical-component (JAXA's) seismometer and three-component geophones. Assessing their potential to detect Titan's seismic activity requires accounting for both instrument self-noise and the environmental noise generated by Titan's atmosphere and surface.
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+Ultimately, this research aims to establish a framework for interpreting future seismic observations and understanding the geophysical activity of Titan and other icy worlds.
+
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid
+            loading="lazy"
+            path="assets/img/titan/ice_attenuation.jpg"
+            title="Frequency-dependent seismic attenuation in ice Ih"
+            class="img-fluid rounded z-depth-1"
+        %}
     </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid
+            loading="lazy"
+            path="assets/img/titan/synthetic_seismograms.jpg"
+            title="Synthetic seismic waveforms for Titan"
+            class="img-fluid rounded z-depth-1"
+        %}
     </div>
 </div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
 
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
+## Relevance to Future Planetary Missions
 
-{% raw %}
+Beyond Titan, these investigations contribute to the broader development of planetary seismology as a tool for exploring the interiors of icy bodies.
 
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
+The combination of thermodynamic modelling, tidal stress calculations, seismic source modelling, and wave propagation simulations provides a framework that can be adapted to other ocean worlds, including Europa and Enceladus, and help prepare for future geophysical investigations beyond Earth.
+
 
 {% endraw %}
