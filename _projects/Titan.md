@@ -29,7 +29,7 @@ My research focuses on investigating Titan's internal structure and seismic acti
     </div>
 </div>
 <div class="caption">
-    Titan as seen by the *Cassini* spacecraft (© NASA/JPL-Caltech)
+    Titan as seen by the Cassini spacecraft (© NASA/JPL-Caltech)
 </div>
 
 ## Internal Structure and Ocean Composition
