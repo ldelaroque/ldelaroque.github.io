@@ -83,7 +83,7 @@ By combining internal structure models, synthetic seismicity catalogues, and sei
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/titan/dragonfly1.jpg"
+            path="assets/img/titan/dragonfly1.jpeg"
             title="Dragonfly"
             class="img-fluid rounded z-depth-1"
         %}
@@ -91,7 +91,7 @@ By combining internal structure models, synthetic seismicity catalogues, and sei
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/titan/dragonfly2.jpg"
+            path="assets/img/titan/dragonfly2.jpeg"
             title="Dragonfly"
             class="img-fluid rounded z-depth-1"
         %}
@@ -99,7 +99,7 @@ By combining internal structure models, synthetic seismicity catalogues, and sei
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/titan/dragonfly3.jpg"
+            path="assets/img/titan/dragonfly3.jpeg"
             title="Dragonfly"
             class="img-fluid rounded z-depth-1"
         %}
