@@ -139,5 +139,3 @@ Beyond Titan, these investigations contribute to the broader development of plan
 
 The combination of thermodynamic modelling, tidal stress calculations, seismic source modelling, and wave propagation simulations provides a framework that can be adapted to other ocean worlds, including Europa and Enceladus, and help prepare for future geophysical investigations beyond Earth.
 
-
-{% endraw %}
