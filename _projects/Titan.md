@@ -4,7 +4,7 @@ title: Titan
 description: 
 img: assets/img/titan.jpeg
 importance: 1
-category: work
+category: planets
 related_publications: true
 ---
 
