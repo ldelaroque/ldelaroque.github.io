@@ -1,12 +1,14 @@
 ---
 layout: page
-title: Titan: Exploring the Interior and Seismic Activity of an Ocean World
+title: Titan
 description: 
 img: assets/img/titan.jpeg
 importance: 1
 category: work
 related_publications: true
 ---
+
+# Exploring the Interior and Seismic Activity of an Ocean World
 
 ## Overview
 
