@@ -5,7 +5,7 @@ permalink: /projects/
 description: Here are the projects I am involved in.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [planets, software]
 horizontal: false
 ---
 
