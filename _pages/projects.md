@@ -2,7 +2,7 @@
 layout: page
 title: Research
 permalink: /projects/
-description: Here are the projects I am involved in.
+description: 
 nav: true
 nav_order: 3
 display_categories: [planets, software]
