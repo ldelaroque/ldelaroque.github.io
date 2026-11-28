@@ -4,7 +4,6 @@
 cv_pdf: /assets/pdf/DELAROQUE_Lorraine_CV.pdf # path to your CV PDF file
 email: delaroque@ipgp.fr # your email address
 inspirehep_id: 1010907
-linkedin_username: lorraine-delaroque-560a351b9 # Inspire HEP author ID
 rss_icon: false # comment this line to hide the RSS icon
 scholar_userid: DNTAErQAAAAJ # your Google Scholar ID
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
