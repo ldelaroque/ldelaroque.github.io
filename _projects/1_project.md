@@ -8,7 +8,7 @@ category: work
 related_publications: true
 ---
 
-# Titan: Exploring the Interior and Seismic Activity of an Ocean World
+# Exploring the Interior and Seismic Activity of an Ocean World
 
 ## Overview
 
