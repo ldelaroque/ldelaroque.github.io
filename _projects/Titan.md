@@ -121,6 +121,8 @@ By combining internal structure models, synthetic seismicity catalogues, and sei
 
 Ultimately, this research aims to establish a framework for interpreting future seismic observations and understanding the geophysical activity of Titan and other icy worlds.
 
+Further information about *Dragonfly* mission is available on the [official mission website](https://dragonfly.jhuapl.edu/)
+
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
