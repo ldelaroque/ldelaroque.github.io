@@ -46,7 +46,7 @@ This work aims to provide physically consistent interior models that can be used
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/titan/titan_interior.jpeg"
+            path="assets/img/titan_interior.jpeg"
             title="Schematic representation of Titan's internal structure (© A. D. Fortes/UCL/STFC)"
             class="img-fluid rounded z-depth-1"
         %}
@@ -54,7 +54,7 @@ This work aims to provide physically consistent interior models that can be used
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/titan/h2o_nh3_eos.png"
+            path="assets/img/h2o_nh3_eos.png"
             title="Thermodynamic properties of H2O-NH3 mixtures"
             class="img-fluid rounded z-depth-1"
         %}
@@ -83,7 +83,7 @@ By combining internal structure models, synthetic seismicity catalogues, and sei
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/titan/dragonfly1.jpeg"
+            path="assets/img/dragonfly1.jpeg"
             title="Dragonfly"
             class="img-fluid rounded z-depth-1"
         %}
@@ -91,7 +91,7 @@ By combining internal structure models, synthetic seismicity catalogues, and sei
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/titan/dragonfly2.jpeg"
+            path="assets/img/dragonfly2.jpeg"
             title="Dragonfly"
             class="img-fluid rounded z-depth-1"
         %}
@@ -99,7 +99,7 @@ By combining internal structure models, synthetic seismicity catalogues, and sei
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/titan/dragonfly3.jpeg"
+            path="assets/img/dragonfly3.jpeg"
             title="Dragonfly"
             class="img-fluid rounded z-depth-1"
         %}
@@ -118,16 +118,16 @@ Ultimately, this research aims to establish a framework for interpreting future 
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/titan/ice_attenuation.jpg"
-            title="Frequency-dependent seismic attenuation in ice Ih"
+            path="assets/img/ice_attenuation.jpg"
+            title="Frequency-dependent seismic attenuation in ice Ih (Delaroque et al., 2026)"
             class="img-fluid rounded z-depth-1"
         %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/titan/synthetic_seismograms.jpg"
-            title="Synthetic seismic waveforms for Titan"
+            path="assets/img/synthetic_seismograms.jpg"
+            title="Synthetic seismic waveforms for Titan (Delaroque et al., 2026)"
             class="img-fluid rounded z-depth-1"
         %}
     </div>
