@@ -60,6 +60,9 @@ This work aims to provide physically consistent interior models that can be used
         %}
     </div>
 </div>
+<div class="caption">
+    (left) Schematic representation of Titan's internal structure (© A. D. Fortes/UCL/STFC). (right) Thermodynamic properties of H2O-NH3 mixtures.
+</div>
 
 ## Seismicity and Tidal Triggering
 
