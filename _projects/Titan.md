@@ -121,7 +121,7 @@ By combining internal structure models, synthetic seismicity catalogues, and sei
 
 Ultimately, this research aims to establish a framework for interpreting future seismic observations and understanding the geophysical activity of Titan and other icy worlds.
 
-Further information about *Dragonfly* is available on the [official mission website](https://dragonfly.jhuapl.edu/)
+Further information about *Dragonfly* is available on the [official mission website](https://dragonfly.jhuapl.edu/).
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -140,6 +140,9 @@ Further information about *Dragonfly* is available on the [official mission webs
             class="img-fluid rounded z-depth-1"
         %}
     </div>
+</div>
+<div class="caption">
+    (Left) Frequency-dependent seismic attenuation in ice Ih (Delaroque et al., 2026). (Right) Synthetic seismic waveforms for Titan (Delaroque et al., 2026).
 </div>
 
 ## Relevance to Future Planetary Missions
