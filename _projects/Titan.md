@@ -127,7 +127,7 @@ Further information about *Dragonfly* is available on the [official mission webs
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/ice_attenuation.jpg"
+            path="assets/img/attenuation_ice.jpeg"
             title="Frequency-dependent seismic attenuation in ice Ih (Delaroque et al., 2026)"
             class="img-fluid rounded z-depth-1"
         %}
