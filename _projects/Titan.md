@@ -135,7 +135,7 @@ Further information about *Dragonfly* is available on the [official mission webs
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid
             loading="lazy"
-            path="assets/img/synthetic_seismograms.jpg"
+            path="assets/img/synthetic_seismograms.png"
             title="Synthetic seismic waveforms for Titan (Delaroque et al., 2026)"
             class="img-fluid rounded z-depth-1"
         %}
