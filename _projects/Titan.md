@@ -8,13 +8,13 @@ category: planets
 related_publications: true
 ---
 
-# Exploring the Interior and Seismic Activity of an Ocean World
+# Exploring the Interior and Seismic Activity of an _Ocean World_
 
 ## Overview
 
-Saturn's largest moon, **Titan**, is one of the most intriguing ocean worlds in the Solar System. Beneath its dense nitrogen-rich atmosphere, methane-based hydrological cycle, and icy surface, Titan is thought to harbour a deep subsurface ocean of liquid water, potentially containing dissolved ammonia (NH₃) or sodium chloride (NaCl).
+Saturn's largest moon, **Titan**, is one of the most intriguing _ocean worlds_ in the Solar System. Beneath its dense nitrogen-rich atmosphere, methane-based hydrological cycle, and icy surface, Titan is thought to harbour a deep subsurface ocean of liquid water, potentially containing dissolved ammonia (NH₃) or sodium chloride (NaCl).
 
-Understanding Titan's interior structure, thermal evolution, and geophysical activity is essential to investigating its origin and evolution, as well as the processes that shape ocean worlds throughout the Solar System.
+Understanding Titan's interior structure, thermal evolution, and geophysical activity is essential to investigating its origin and evolution, as well as the processes that shape _ocean worlds_ throughout the Solar System.
 
 My research focuses on investigating Titan's internal structure and seismic activity, with the broader goal of assessing the potential for future seismic observations by NASA's ***Dragonfly*** mission.
 
@@ -149,5 +149,5 @@ Further information about *Dragonfly* is available on the [official mission webs
 
 Beyond Titan, these investigations contribute to the broader development of planetary seismology as a tool for exploring the interiors of icy bodies.
 
-The combination of thermodynamic modelling, tidal stress calculations, seismic source modelling, and wave propagation simulations provides a framework that can be adapted to other ocean worlds, including Europa and Enceladus, and help prepare for future geophysical investigations beyond Earth.
+The combination of thermodynamic modelling, tidal stress calculations, seismic source modelling, and wave propagation simulations provides a framework that can be adapted to other _ocean worlds_, including Europa and Enceladus, and help prepare for future geophysical investigations beyond Earth.
 
